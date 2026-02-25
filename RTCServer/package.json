@@ -1,0 +1,31 @@
+{
+  "name": "express-project",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "dependencies": {
+    "cookie-parser": "~1.4.3",
+    "debug": "~2.6.9",
+    "diskinfo": "latest",
+    "express": "~4.16.0",
+    "fluent-ffmpeg": "latest",
+    "http": "latest",
+    "http-errors": "~1.6.2",
+    "iconv-lite": "latest",
+    "ini": "latest",
+    "jade": "~1.11.0",
+    "jquery": "latest",
+    "jsdom": "latest",
+    "md5": "^2.2.1",
+    "morgan": "~1.9.0",
+    "mssql": "^4.3.0",
+    "mysql2": "^3.16.0",
+    "node-machine-id": "latest",
+    "node-schedule": "latest",
+    "oracledb": "^3.1.0",
+    "pm2": "latest",
+    "urlencode": "latest"
+  }
+}
