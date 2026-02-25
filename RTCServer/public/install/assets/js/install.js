@@ -48,6 +48,8 @@ function step1_next()
 //	{
 		var dbPort = get_defaultport(dbType) ;
 		$("#DBPort").val(dbPort);
+		var dbUser = get_defaultuser(dbType) ;
+		$("#DBUser").val(dbUser);
 //	}
 
 
@@ -57,7 +59,7 @@ function step1_next()
 		$("#DBUser").val("SYSDBA");
 	}else{
 		$("#row_dbname").show();
-		$("#DBUser").val($("#DBUser1").val());
+		//$("#DBUser").val($("#DBUser1").val());
 	}
 		
 
@@ -112,6 +114,21 @@ function get_defaultport(dbtype)
 			return 5236;
 		default: 
 			return 1433; // mariadb/mysql
+	}
+}
+
+function get_defaultuser(dbtype)
+{
+	switch(dbtype)
+	{
+		case "mysql":
+			return "root";
+//		case "oracle":
+//			return 1521;
+//		case "dm":
+//			return 5236;
+		default: 
+			return "sa"; // mariadb/mysql
 	}
 }
 
