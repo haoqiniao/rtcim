@@ -280,7 +280,7 @@ function track() {
 					$typepath=str_replace(strrchr($row["typepath"], "."),"",$row["typepath"]).$downloadExt;
 					$storagePath = $doc  -> modify_file(getStoragePath('OnlineFile/'.$row["myid"].'/'.$recordcount.'/'.$typepath),$typepath) ;
 					//sendlog($storagePath."|".$filpath, getStoragePath("OnlineFile/2/2/webedior-ajax8.log"));
-					$filpath = 'OnlineFile/'.$row["myid"].'/'.$recordcount.'/'.iconv_str(get_basename($storagePath),'gbk', 'utf-8');
+					$filpath = 'OnlineFile/'.$row["myid"].'/'.$recordcount.'/'.get_basename($storagePath);
 					//sendlog($storagePath."|".$filpath, getStoragePath("OnlineFile/2/2/webedior-ajax6.log"));
 					$file_item = $doc -> save_file4($onlineid,$filpath,$row["typepath"],$row["pcsize"],$row["myid"],$row["usname"],CurUser::GetUserName().get_lang('doceditor_edited_document'),$body_stream);
 					switch ($row["formfiletype"]) {

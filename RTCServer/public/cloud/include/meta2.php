@@ -35,7 +35,7 @@
 <script type="text/javascript" src="/cloud/assets/js/site.js?ver=20231124"></script>
 <script type="text/javascript" src="/cloud/assets/js/upload.js?ver=20141023"></script>
 <script type="text/javascript" src="/cloud/assets/js/passport.js?ver=20141023"></script>
-<script type="text/javascript" src="/cloud/assets/js/hash1.js?ver=20250527"></script>
+<script type="text/javascript" src="/cloud/assets/js/hash1.js?ver=20260310"></script>
 <script type="text/javascript" src="/cloud/assets/js/root.js?ver=20231027"></script>
 <script type="text/javascript" src="/cloud/assets/js/dropzone.js"></script>
     

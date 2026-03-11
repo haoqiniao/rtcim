@@ -209,7 +209,7 @@ window.onload = function(){
     
         $("#livechat").css("left",listPos.left).css("top",listPos.top) ;
         }else{
-        var str = '<dl id="livechat" class="flutter flicker"><img class="ysf-online-invite-img" src="' + rootPath + "/livechat/assets/img/dialogue.png" + '"/></dl>';
+        var str = '<dl id="livechat" class="flutter flicker"><img class="ysf-online-invite-img" src="' + rootPath + "/livechat/assets/img/function_icon_service_center.png" + '"/></dl>';
         $("body").append(str) ;
     
         //drawList($("#livechat dd")) ;
@@ -417,6 +417,7 @@ window.onload = function(){
             if(result.status){
                     //console.log(JSON.stringify(result));
                 var url = appPath + "win_r.html?ipaddress=" + rootPath1 + "&connectType=" + connectType + "&loginname=" + loginName + "&typeid=" + typeid + "&isnotsend=" + isnotsend + "&LangType=<?=$LangType?>&my_userid=<?=getValue("my_userid")?>&rnd=" + Math.random();
+                console.log(url);
                 if(goods_name) url +="&goods_info=" + escape(escape("{q@"+callback_url+"|"+goods_image+"|"+unescape(goods_name)+"|"+unescape(goods_price)+"}"));
                 if(userid) url +="&userid=" + userid;
                 if(fcname) url +="&username=" + fcname;
@@ -729,7 +730,7 @@ window.onload = function(){
     }else{
      if(!window.layui) var strScript="/static/js/layui/layui.js";
      var strCss="/livechat/assets/css/livechat.css";
-     var listPos = {top:h - 50,left:w - 50,right:"1%"} ;
+     var listPos = {top:h - 120,left:w - 50,right:"1%"} ;
      var invitePos = {top:h/2-150,left:w/2} ;
      var ratePos = {top:h/2-250,left:w/2-170} ;
     }

@@ -66,10 +66,10 @@ function format_data(data)
 		
 	if (data.to_type == 1){
 		data.doc_attribution = "<?=get_lang('icon_folder_public')?>" ;
-		data.path_url="#public/"+data.path_url;
+		data.path_url="#public/"+escape(data.path_url);
 	}else{
 		data.doc_attribution = "<?=get_lang('icon_folder_person')?>" ;
-		data.path_url="#person/"+data.path_url;
+		data.path_url="#person/"+escape(data.path_url);
 	}
 
 	data.path = "<a href=\"javascript:void(0)\" onclick=\"path_to('" + data.path_url + "')\">" + data.path_text + "</a>" ;

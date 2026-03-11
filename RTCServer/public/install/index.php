@@ -61,15 +61,8 @@ label {
 						<fieldset>
 							<legend><?= get_lang("environment_check")?></legend>
 							<ul>
-								<?php if ($os == "windows") {?>
 								<li><?=check_func(version_compare("5.4", PHP_VERSION, ">")?'mysql_connect':'mysqli_connect');?><?=get_lang("environment_check_mysql")?></li>
                                 <li><?=check_func(version_compare("5.4", PHP_VERSION, ">")?'mssql_connect':'sqlsrv_connect');?><?=get_lang("environment_check_mssql")?></li>
-								<?php }?>
-								<?php if ($os == "linux") {?>
-                                <li><?=check_func('mysql_connect');?><?=get_lang("environment_check_mysql")?></li>
-                                <li><?=check_func(version_compare("5.4", PHP_VERSION, ">")?'mssql_connect':'sqlsrv_connect');?><?=get_lang("environment_check_mssql")?></li>
-								<li><?=check_func('dm_connect');?><?=get_lang("environment_check_dm")?></li>
-								<?php }?>
 							</ul>
 
 						</fieldset>
@@ -90,15 +83,8 @@ label {
 									<div>
 										<label class="pull-left"><input type="radio" name="rad_dbtype" id="rad_dbtype_1" value="-1" <?=$DBType != "access"?"checked":""?> /> <?= get_lang("db_type_other")?> </label>
 										<select class="form-control pull-left" name="drp_dbtype" id="drp_dbtype" style="width:305px;margin-left:10px;<?=$DBType == "access"?"display:none":""?>" >
-										  <?php if ($os == "windows") {?>
                                           <option value="mysql" <?=$DBType == "mysql"?"selected='selected'":""?>><?= get_lang("db_dbtype_mysql")?></option>
 										  <option value="mssql" <?=$DBType == "mssql"?"selected='selected'":""?>><?= get_lang("db_dbtype_mssql")?></option>             
-										  <?php }?>
-                                          <?php if ($os == "linux") {?>
-                                         <option value="mysql" <?=$DBType == "mysql"?"selected='selected'":""?>><?= get_lang("db_dbtype_mysql")?></option>
-                                         <option value="mssql" <?=$DBType == "mssql"?"selected='selected'":""?>><?= get_lang("db_dbtype_mssql")?></option>
-                                          <option value="dm" <?=$DBType == "dm"?"selected='selected'":""?>><?= get_lang("db_dbtype_dm")?></option>
-                                          <?php }?>
 										</select>
 
 									</div>

@@ -56,7 +56,6 @@
 
 
 <script type="text/javascript">
-
     var dataList ;
 	var _lang = "<?=LANG_TYPE?>";
     

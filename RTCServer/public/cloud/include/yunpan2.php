@@ -353,7 +353,7 @@ if ($userId == 0)
   <script src="/cloud/assets/js/data.js"></script>
   <script src="/cloud/assets/js/handledata.js"></script>
   <script src="/cloud/assets/js/tools.js"></script>
-  <script src="/cloud/assets/js/doc2.js?ver=20250423"></script>
+  <script src="/cloud/assets/js/doc2.js?ver=20260310"></script>
   <script src="/cloud/assets/js/htmlTemplate.js"></script>
   <script src="/cloud/assets/js/index.js"></script>
   <script type="text/javascript" src="/cloud/assets/js/doc_list1.js?ver=20250613"></script>

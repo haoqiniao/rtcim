@@ -1640,8 +1640,8 @@ layui.define(['laytpl', 'upload', 'layer-mobile', 'zepto'], function(exports){
 	  //focusInsert(thatChat.textarea[0], msg);
 	  sendMessage1(msg);
 	  events.addmenuHide();
-	  location.href = get_meeting_url(0,meetingurl.point) ;	
-	  //window.open(get_meeting_url(0,meetingurl.point)) ;
+	  //location.href = get_meeting_url(0,meetingurl.point) ;	
+	  window.open(get_meeting_url(0,meetingurl.point)) ;
     }
     ,startvideo: function(othis, e){
 	  thatChat = thisChat();
@@ -1649,8 +1649,9 @@ layui.define(['laytpl', 'upload', 'layer-mobile', 'zepto'], function(exports){
 	  //focusInsert(thatChat.textarea[0], msg);
 	  sendMessage1(msg);
 	  events.addmenuHide();
-	  location.href = get_meeting_url(1,meetingurl.point) ;	
-	  //window.open(get_meeting_url(1,meetingurl.point)) ;
+	  //alert(get_meeting_url(1,meetingurl.point));
+	  //location.href = get_meeting_url(1,meetingurl.point) ;	
+	  window.open(get_meeting_url(1,meetingurl.point)) ;
     }
     //表情
     ,face: function(othis, e){

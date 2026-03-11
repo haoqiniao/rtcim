@@ -677,7 +677,7 @@ function doc_search()
 	var value = $("#search_key").val();
 	var url = location.hash ;
 	if (value != "")
-		url = "#search/" + encode64(value) + "-" + root_type + "-" + parent_id + "-0" ;
+		url = "#search/" + escape(value) + "-" + root_type + "-" + parent_id + "-0" ;
 	load_data(url);
 }
 
@@ -846,7 +846,7 @@ function doc_open(item_id)
 	{
 		//open folder
 		//console.log($(doc_item).attr("data-name") + "_" + $(doc_item).attr("data-type") + "_" + $(doc_item).attr("data-id") + "_" + $(doc_item).attr("data-rootid") + "_" + hash.param);
-		hash_to(encode64($(doc_item).attr("data-name")) + "_" + $(doc_item).attr("data-type") + "_" + $(doc_item).attr("data-id") + "_" + $(doc_item).attr("data-rootid"),hash.param) ;
+		hash_to(escape($(doc_item).attr("data-name")) + "_" + $(doc_item).attr("data-type") + "_" + $(doc_item).attr("data-id") + "_" + $(doc_item).attr("data-rootid"),hash.param) ;
 	}
 }
 
