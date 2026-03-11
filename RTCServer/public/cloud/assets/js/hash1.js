@@ -137,7 +137,7 @@ function path_create(arr_url)
 		
 		var name = "" ;
 		if (path_valid(arr_url,i))
-			name = decodeURI(decode64(arr_item[0])) ;
+			name = unescape(arr_item[0]) ;
 		else
 			name = path_getname(arr_item[0].split("-")[0]) ;
 			//console.log(decode64(arr_item[0]));
@@ -154,7 +154,7 @@ function path_create(arr_url)
 	{
 		if (label == "search"){
 			var arr_item = arr_url[1].split("-");
-			key = decode64(arr_item[0]) ;
+			key = unescape(arr_item[0]) ;
 			root_type = arr_item[1] ;
 			parent_id = arr_item[2] ;
 		}else{
@@ -406,9 +406,9 @@ function path_getname(name)
 		default:
 			var arr = name.split("_");
 			if (arr.length == 4)
-				return decode64(arr[0]) ;
+				return unescape(arr[0]) ;
 			else
-				return decode64(name) ;
+				return unescape(name) ;
 	}
 }
 

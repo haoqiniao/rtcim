@@ -102,19 +102,20 @@
 				$path_data = $doc -> get_path_data(DOC_VFOLDER,$row["ptpfolderid"]);
 				foreach($path_data as $node)
 				{
-					$name = base64_encode(mb_convert_encoding($node["doc_name"],'GBK','UTF-8')) ;
-					$path_text = $name."_".$node["doc_type"]."_".$node["col_id"]."_0" . ($path_text?"/":"") . $path_text ;
+					//$name = base64_encode(mb_convert_encoding($node["doc_name"],'GBK','UTF-8')) ;
+					$path_text = $node["doc_name"]."_".$node["doc_type"]."_".$node["col_id"]."_0" . ($path_text?"/":"") . $path_text ;
 				}
+				//$path_text=rawurlencode($path_text);
 
 				if ((int)$row["to_type"] == 1){
-					$path_text="#public/".$path_text;
+					$path_text="public/".$path_text;
 					if (DocAce::can1(DOCACE_UPDATE,DOC_FOLDER,$row["ptpfolderid"],$root_id,1)){
 						 $ac = "view";
 						 if (DocAce::can1(DOCACE_EDIT,DOC_FOLDER,$row["ptpfolderid"],$root_id,1)) $ac = "edit";
 					}else $ac = "no";
-				}else $path_text="#person/".$path_text;
+				}else $path_text="person/".$path_text;
 
-				$path_text = getRootPath().'/cloud/include/yunpan.html'.$path_text;
+				//$path_text = getRootPath().'/cloud/include/yunpan.html'.$path_text;
 //				echo $path_text;
 //				exit();
 				break;
@@ -340,6 +341,8 @@ $response = substr($response, 0, -1);
 <script>
 // 获取弹窗
 var modal = document.getElementById('myModal');
+var path_text="<?=$path_text?>";
+if(path_text!="http://www.haoqiniao.cn") path_text="<?=getRootPath().'/cloud/include/yunpan.html#'?>"+escape(path_text);
  
 // 获取图片插入到弹窗 - 使用 "alt" 属性作为文本部分的内容
 //var img = document.getElementById('myImg');
@@ -507,7 +510,7 @@ modal.onclick = function() {
 						about: false,
 						feedback: false,
 						goback: {
-							url: "<?php echo $path_text?>",
+							url: path_text,
 						},
 						chat: false,
 						comments: false,

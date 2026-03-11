@@ -1,4 +1,3 @@
-SET FOREIGN_KEY_CHECKS = 0;
 
 -- ----------------------------------------------------------------------------
 -- Table rtcdbms.OnlineHeat
@@ -1671,7 +1670,6 @@ CREATE TABLE `PtpFolder` (
   `CreatorName` VARCHAR(200) CHARACTER SET 'utf8mb4' NULL DEFAULT 'admin',
   PRIMARY KEY (`PtpFolderID`));
 
-
 -- ----------------------------------------------------------------------------
 -- Table rtcdbms.PtpFile
 -- ----------------------------------------------------------------------------
@@ -1842,4 +1840,3 @@ CREATE TABLE `OnlineRevisedFile` (
   `CreatorID` VARCHAR(50) CHARACTER SET 'utf8mb4' NULL,
   `CreatorName` VARCHAR(200) CHARACTER SET 'utf8mb4' NULL,
   PRIMARY KEY (`ID`));
-SET FOREIGN_KEY_CHECKS = 1;

@@ -13,7 +13,7 @@ foreach($data_ro as $k=>$v){
 <html>
 <head>
     <?php  require_once("include/meta.php");?>
-	<link type="text/css" rel="stylesheet" href="assets/css/board.css" />
+	<link type="text/css" rel="stylesheet" href="assets/css/board.css?ver=20150504" />
 	<script type="text/javascript" src="/static/js/msg_reader.js"></script>
 <style>
 .data-list .doc_icon{float:left;width:32px;height:32px;padding:0px; position:relative;}

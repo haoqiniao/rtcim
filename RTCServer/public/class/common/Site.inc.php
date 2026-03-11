@@ -1477,17 +1477,17 @@ function g($name, $defaultValue = "") {
 	}
 	
 	function isPublicNet(){ 
-	    $http_type = ((isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')) ? 'https://' : 'http://';
-		if($http_type=='https://'&&g ( "source" )=='kefu'){
-			header("Access-Control-Allow-Origin: *");
-			header('Access-Control-Allow-Headers: X-Requested-With,X_Requested_With');
-			return ;
-		}
+//	    $http_type = ((isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')) ? 'https://' : 'http://';
+//		if($http_type=='https://'&&g ( "source" )=='kefu'){
+//			header("Access-Control-Allow-Origin: *");
+//			header('Access-Control-Allow-Headers: X-Requested-With,X_Requested_With');
+//			return ;
+//		}
 		//if(OPENPLATFORM){
 			ob_clean ();
 			//if(g ( "source" )=='kefu'){
 			header("Access-Control-Allow-Origin: *");
-			header('Access-Control-Allow-Headers: X-Requested-With,X_Requested_With');
+			header('Access-Control-Allow-Headers: X-Requested-With,X_Requested_With,Content-Type, cache-control');
 			//}
 		//}   
 	}

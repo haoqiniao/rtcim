@@ -46,3 +46,5 @@ GO
 
 ALTER TABLE [dbo].[lv_user_form] ADD  CONSTRAINT [DF_lv_user_form_To_Type]  DEFAULT ((0)) FOR [To_Type]
 GO
+
+update lv_user_ro set To_Type=0

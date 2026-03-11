@@ -96,7 +96,7 @@ class Doc
 			$antLog->log(CurUser::getUserName().get_lang("class_doc_warning12").$filename.get_lang("class_doc_warning15"),CurUser::getUserId(),$_SERVER['REMOTE_ADDR'],20);
 		 return array("status"=>0,"msg"=>get_lang("class_doc_warning8"));
 		}
-		$target_file = iconv_str($filename,"gbk","utf-8") ;  // root_dir/guid_filename
+		$target_file = $filename ;  // root_dir/guid_filename
 
 		return array("status"=>1,"target"=>$target_file,"filename"=>$filename,"filesize"=>$filesize);
 	}
@@ -875,7 +875,7 @@ class Doc
 				$root_dir = $this -> get_root_dir(0,$curr_id) ;
 				$antLog->log(CurUser::getUserName().get_lang("class_doc_warning16").$root_dir["default_dir"],CurUser::getUserId(),$_SERVER['REMOTE_ADDR'],23);
 				//
-				//@rmdir(iconv_str($root_dir["default_dir"],"utf-8","gbk"));
+				//@rmdir($root_dir["default_dir"]);
 			}
 
 			//删除数据

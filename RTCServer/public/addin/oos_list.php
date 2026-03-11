@@ -3,7 +3,7 @@
 <html>
 <head>
     <?php  require_once("include/meta.php");?>
-	<link type="text/css" rel="stylesheet" href="assets/css/board.css" />
+	<link type="text/css" rel="stylesheet" href="assets/css/board.css?ver=20150504" />
 </head>
 <body>
 
