@@ -5,7 +5,7 @@ Shared Document Management
 --------------------------
 
 ![avatar](http://www.rtcim.com/templets/54/img/20150115151039_14470.jpg)
-![avatar](http://www.rtcim.com/templets/54/img/17.jpg)
+![avatar](http://www.rtcim.com/templets/54/img/17.jpg)  [![视频封面](http://www.rtcim.com/img/18.png)](https://www.instagram.com/reel/DV7o5sSDjdN/?igsh=MWdyaTVsczczOXpyeQ==)
 ![avatar](http://www.rtcim.com/templets/54/img/4.jpg)
 ![avatar](http://www.rtcim.com/img/rtc1770933936.png)
 ![avatar](http://www.rtcim.com/templets/54/img/13.jpg)    ![avatar](http://www.rtcim.com/templets/54/img/14.jpg)
