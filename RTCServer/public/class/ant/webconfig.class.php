@@ -143,6 +143,7 @@ class WebConfig
 
 		}
 
+		//if(getOS()=='windows') 
 		$text = "<?php\r\n" . $text . "\r\n?>" ;
 		//$this -> config_file = __ROOT__ . "/config/config1.inc.php" ;
 

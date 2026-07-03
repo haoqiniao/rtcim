@@ -76,6 +76,7 @@ define("MENU","LIVECHAT_BLACKIP") ;
     var where = "" ;
     var field = "<?=g("field") ?>" ;
     var key = "<?=g("key") ?>" ;
+	var query = "loginname=<?=g("loginname") ?>&password=<?=g("password") ?>" ;
     
     $(document).ready(function(){
     

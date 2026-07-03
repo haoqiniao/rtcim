@@ -59,14 +59,14 @@ var upperid = "<?=g("upperid") ?>";
 var doc_id = "<?=g("col_id") ?>";
 var appPath = "<?=getRootPath() ?>";
 var defaultImg = appPath + "/livechat/assets/img/default.png" ;
-
+var query = "loginname=<?=g("loginname") ?>&password=<?=g("password") ?>" ;
 $(document).ready(function(){
    if (upperid != "")
    {
 		$("#upperid").val(upperid);
    }
    if (!doc_id) CKEDITOR.replace('ncontent');
-   dataForm = $("#form").attr("data-id",doc_id).dataForm({getcallback:col_getCallBack,savecallback:col_saveCallBack1});
+   dataForm = $("#form").attr("data-id",doc_id).attr("data-query",query).dataForm({getcallback:col_getCallBack,savecallback:col_saveCallBack1});
     $("#btn_save").click(function(){
         saveCol();
         return false ;
@@ -113,7 +113,7 @@ function saveCol()
 	});
 	 $("#ncontent").val(newContent);
 	 if(!title) title=left($("#ncontent").val().replace(/<[^>]+>/g,""),13);
-	var url = getAjaxUrl("col","createcol");
+	var url = getAjaxUrl("col","createcol",query);
 	var param = {"doc_id":doc_id,"colro_myid":"<?=$colro_myid ?>","doc_type":105,"parent_id":$("#upperid").val(),"title":title,"content":escape($("#ncontent").val()),"types":listtype,"iskefu":1} ;
 	//document.write(url+JSON.stringify(param));
 	$.getJSON(url,param , function(result){

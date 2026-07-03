@@ -760,7 +760,7 @@ window.onload = function(){
     var ischathistory = "<?=$ischathistory ?>";
 
       getScript(rootPath + "/livechat/assets/js/protocolcheck.js",function(){
-            getStyle(rootPath + "/livechat/assets/css/list.css",function(){
+            getStyle(rootPath + "/livechat/assets/css/list.css?ver=20251216",function(){
                   if(strScript){
                        getScript(rootPath + strScript,function(){
                           if(window.jQuery){

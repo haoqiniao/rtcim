@@ -10,7 +10,7 @@ $userid=$row["userid"];
 <html>
 <head>
     <?php  require_once("../include/meta.php");?>
-	<script type="text/javascript" src="../assets/js/livechat_question.js?ver=20240123"></script>
+	<script type="text/javascript" src="../assets/js/livechat_question.js?ver=20250414"></script>
     <script src="/static/js/msg_reader.js"></script>
     <script src="/static/js/ckeditor/ckeditor.js"></script>
 </head>
@@ -47,7 +47,7 @@ $userid=$row["userid"];
                     <tr class="row-${questionid}" data-id="${questionid}" data-ord="${ord}">
                         <td><input type="checkbox" name="chk_Id" value="${questionid}"></td>
                         <td>
-                            <a href="javascript:void(0);" action-data="${questionid}" action-type="question_edit">${subject}</a>
+                            <a href="javascript:void(0);" action-data="${questionid}" action-type="question_edit1">${subject}</a>
                         </td>
                         <td>${usertext}</td>
                         <td><a href="javascript:void(0);" class="icon-check${col_top}" data-value="${col_top}" action-data="${questionid},'col_top',this"  action-type="dataList.setSwitch"></a></td>
@@ -72,6 +72,7 @@ $userid=$row["userid"];
 <script type="text/javascript">
     var dataList ;
 	var appPath = "<?=getRootPath() ?>"; 
+	var query = "loginname=<?=g("loginname") ?>&password=<?=g("password") ?>" ;
 	
     $(document).ready(function(){
         dataList = $("#datalist").attr("data-where",get_where()).dataList(formatData);

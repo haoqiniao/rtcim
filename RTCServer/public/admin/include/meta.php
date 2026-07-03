@@ -10,7 +10,7 @@
 <script type="text/javascript" src="/static/js/jquery.tmpl.min.js"></script>
 <script type="text/javascript" src="/static/js/jquery.validate.js"></script>
 <script type="text/javascript" src="/static/js/messages_<?=LANG_TYPE?>.js"></script>
-<script type="text/javascript" src="/admin/langs/<?=LANG_TYPE?>/lang.js?ver=202500613"></script>
+<script type="text/javascript" src="/admin/langs/<?=LANG_TYPE?>/lang.js?ver=20240414"></script>
 
 <link type="text/css" rel="stylesheet" href="/static/js/bootstrap-datetimepicker.css" />
 <script type="text/javascript" src="/static/js/bootstrap-datetimepicker.js"></script>
@@ -18,7 +18,7 @@
 
 <script type="text/javascript" src="/static/js/common.js?ver=20240414"></script>
 <script type="text/javascript" src="/static/js/dataList.js"></script>
-<script type="text/javascript" src="/static/js/dataForm.js?ver=20140930"></script>
+<script type="text/javascript" src="/static/js/dataForm.js?ver=20240414"></script>
 
 <link type="text/css" rel="stylesheet" href="/static/js/dhtmlxtree/dhtmlxtree.css">
 <script type="text/javascript" src="/static/js/dhtmlxtree/dhtmlxcommon.js"></script>

@@ -304,8 +304,23 @@ direction:'up'
 </div>
 
 <script> 
+function checkVersion() {
+    var u = navigator.userAgent.toLowerCase();
+    var version = {
+        "ios" : u.indexOf("iphone") > -1,
+        "android" : u.indexOf("android") > -1 || u.indexOf("linux") > -1,
+        "safari" : u.indexOf("iphone") > -1,
+        "weixin" : u.indexOf("nettype") >-1
+    };
+    return version;
+}
 function get_filepath(e)
 {
+	var version = checkVersion();
+	if (version.weixin){ 
+		alert("微信不支持任何文件下载,请打开其他浏览器下载!");
+		return ;
+	}
 	var url = getAjaxUrl("msg","get_file1","myid=public");
 	//document.write(url);
 	$.ajax({

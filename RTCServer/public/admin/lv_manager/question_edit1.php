@@ -1,4 +1,4 @@
-<?php  require_once("../include/fun.php");?>
+<?php  require_once("../include/fun1.php");?>
 <?php
 //$chater = new Model("lv_question");
 //$data = $chater -> getList();
@@ -83,7 +83,7 @@ var dataForm ;
 var QuestionId = "<?=g("id") ?>"; 
 $(document).ready(function(){
    if (!QuestionId) CKEDITOR.replace('usertext');
-   dataForm = $("#form_question").attr("data-id",QuestionId).dataForm({getcallback:question_getCallBack,savecallback:question_saveCallBack});
+   dataForm = $("#form_question").attr("data-id",QuestionId).attr("data-query",query).dataForm({getcallback:question_getCallBack,savecallback:question_saveCallBack});
     $("#btn_save").click(function(){
         save();
         return false ;

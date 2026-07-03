@@ -5,6 +5,28 @@
 ?>
               <div class="modal-body">
                         <h4>数据库配置教程</h4>
+                        <p>mysql</p>
+                        <ul class="list-unstyled">
+                          <li>
+                            <p>操作系统win10/windows server 2016或者以上。</p>
+                          </li>
+                        </ul>
+                        <ul class="list-unstyled">
+                          <li>
+                            <p>双击RTC_Server.exe，选择其他目录安装。</p>
+                          </li>
+                        </ul>
+                        <ul class="list-unstyled">
+                          <li>
+                            <p>退出防护软件,双击桌面图标RTCServerWeb。</p>
+                          </li>
+                        </ul>
+                        <p>sqlserver</p>
+                        <ul class="list-unstyled">
+                          <li>
+                            <p>点击电脑左下方的“开始”-&gt;“Microsoft SQL Server2022”-&gt;“SQL Server2022配置管理器”-&gt; “SQL Server网络配置” --&gt;点击“RTCSERVER协议” --&gt; 双击右侧的“TCP/IP” --&gt;选择“IP地址”就能看到端口号了。</p>
+                          </li>
+                        </ul>
                         <ul class="list-unstyled"><li>
                           <p>点击电脑左下方的“开始”-&gt;“Microsoft SQL Server2022”-&gt;“SQL Server2022配置管理器”-&gt; “SQL Server网络配置” --&gt;点击“RTCSERVER协议” --&gt; 双击右侧的“TCP/IP” --&gt;选择“IP地址”就能看到端口号了。<br />
                             步骤一：先把上面的动态端口号删掉。<br />

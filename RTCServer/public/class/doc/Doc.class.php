@@ -831,7 +831,7 @@ class Doc
 			}
 			$arr_sql[] = "delete from OnlineHeat where OnlineID=" . $doc_id;
 			$arr_sql[] = "delete from OnlineForm where OnlineID=" . $doc_id;
-			$arr_sql[] = "delete from OnlineFile where FormFileType=7 and OnlineID=" . $doc_id;
+			$arr_sql[] = "delete from OnlineFile where OnlineID=" . $doc_id;
 			$arr_sql[] = "delete from OnlineRevisedFile where OnlineID=" . $doc_id;
 				break;
 			case 3 :

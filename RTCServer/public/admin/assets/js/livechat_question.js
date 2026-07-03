@@ -21,9 +21,9 @@
 	function question_edit1(id)
 	{
 		if (id == undefined)
-			dialog("question",langs.question_create,"question_edit1.html") ;
+			dialog("question",langs.question_create,"question_edit1.html?"+ query) ;
 		else
-			dialog("question",langs.question_edit,"question_edit1.html?id=" + id ) ;
+			dialog("question",langs.question_edit,"question_edit1.html?id=" + id +"&"+ query) ;
 	}
 	
 	var id = "" ;

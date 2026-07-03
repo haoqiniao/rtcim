@@ -56,7 +56,7 @@ $data = $db -> executeDataTable($sql) ;
 var dataForm ;
 var TypeID = "<?=g("id") ?>"; 
 $(document).ready(function(){
-   dataForm = $("#form_blackip").attr("data-id",TypeID).dataForm({getcallback:blackip_getCallBack,savecallback:blackip_saveCallBack});
+   dataForm = $("#form_blackip").attr("data-id",TypeID).attr("data-query",query).dataForm({getcallback:blackip_getCallBack,savecallback:blackip_saveCallBack});
     $("#btn_save").click(function(){
         save();
         return false ;

@@ -89,7 +89,7 @@ class User extends Model {
 				"delete from PtpForm where MyID=" . $userId . " or UserID=" . $userId,
 				"delete from PtpFolder where MyID=" . $userId,
 				"delete from PtpFile where MyID=" . $userId,
-				"delete from OnlineFile where FormFileType=7 and MyID=" . $userId,
+				"delete from OnlineFile where MyID=" . $userId,
 				"delete from OnlineForm where MyID=" . $userId . " or UserID=" . $userId,
 				"delete from OnlineHeat where MyID=" . $userId,
 				"delete from OnlineRevisedFile where MyID=" . $userId,
