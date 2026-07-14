@@ -267,7 +267,7 @@ function SendNotification($UserID,$FcName,$MessengText)
 	if($PlatForm=="1"){
 		switch($ManuFacturer)
 		{
-			case "oppo": case "vivo": case "honor":
+			case "oppo": case "oneplus": case "realme": case "vivo": case "honor":
 				return array("target"=>$Registration_Id,"tel1"=>$Tel1,"status"=>2);
 			case "huawei":
 				return array("target"=>$Registration_Id,"status"=>3);
